@@ -1,3 +1,3 @@
-Semantic Commit
+## Semantic Commit
 
 - [Semantic Commit]()
